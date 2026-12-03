@@ -1,0 +1,6 @@
+{
+  "name": "My Detailing Gaziantep",
+  "description": "Gaziantep Şehitkamil'de PPF kaplama, cam filmi, pasta cila (boya koruma), detaylı temizlik, çelik rötuş ve göçük onarım stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

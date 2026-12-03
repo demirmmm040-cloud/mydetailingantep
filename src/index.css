@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Urbanist", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-obsidian: #0A0B0D;
+  --color-charcoal: #14161A;
+  --color-graphite: #1E2127;
+  --color-steel: #68707A;
+  --color-silver-border: #D4D7DD;
+  --color-silver-surface: #ECEEF1;
+  --color-offwhite: #F6F7F8;
+  --color-crimson: #D91E2A;
+  --color-crimson-hover: #B81620;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom subtle architectural grid for empty media slots */
+.media-slot-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.media-slot-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(10, 11, 13, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 11, 13, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
