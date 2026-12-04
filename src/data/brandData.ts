@@ -74,18 +74,6 @@ export const HERO_MEDIA_SLOT: MediaAssetSlot = {
   note: 'My Detailing Gaziantep stüdyo tanıtım videosu.',
 };
 
-export const ABOUT_MEDIA_SLOT: MediaAssetSlot = {
-  id: 'about-studio-photo',
-  label: 'My Detailing Stüdyo',
-  aspectLabel: '16:10',
-  mediaKind: 'image',
-  mediaUrl:
-    '/assets/aistudio/SaveClip.App_525953804_17941667205020793_327438054188007887_n_d81a961f.jpg',
-  imagePosition: 'object-[center_74%]',
-  alt: 'My Detailing Gaziantep stüdyosunda uygulaması tamamlanmış beyaz BMW 5 Serisi',
-  note: 'My Detailing Gaziantep uygulama stüdyosu.',
-};
-
 export const CTA_MEDIA_SLOT: MediaAssetSlot = {
   id: 'cta-backdrop',
   label: 'Alt Vurgu Stüdyo Görseli',
