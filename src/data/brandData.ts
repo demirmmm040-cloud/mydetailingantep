@@ -121,9 +121,9 @@ export const SERVICES: ServiceItem[] = [
       label: 'PPF Kaplama Fotoğrafı',
       aspectLabel: '16:10',
       mediaKind: 'image',
-      mediaUrl: '/assets/aistudio/unnamed__28__9006a3ca.webp',
-      imagePosition: 'object-[center_45%]',
-      alt: 'Siyah Audi A3 kaputunda şeffaf PPF kaplama uygulaması',
+      mediaUrl: '/assets/aistudio/Parlak_BMW_de_PPF_Kaplama_Uygulamas__2d0469a5.png',
+      imagePosition: 'object-center',
+      alt: 'My Detailing stüdyosunda siyah BMW kaputuna şeffaf PPF kaplama uygulaması',
       note: 'PPF uygulama süreci.',
     },
   },
@@ -140,9 +140,9 @@ export const SERVICES: ServiceItem[] = [
       label: 'Cam Filmi Fotoğrafı',
       aspectLabel: '16:10',
       mediaKind: 'image',
-      mediaUrl: '/assets/aistudio/unnamed__31__5e9f56c3.webp',
+      mediaUrl: '/assets/aistudio/Profesyonel_Cam_Filmi_Uygulamas__7b0663a8.png',
       imagePosition: 'object-center',
-      alt: 'Arka cam filmi çekme ve uygulama detayı',
+      alt: 'My Detailing stüdyosunda siyah aracın yan camına cam filmi uygulama detayı',
       note: 'Cam filmi uygulaması.',
     },
   },
@@ -159,9 +159,10 @@ export const SERVICES: ServiceItem[] = [
       label: 'Pasta Cila Fotoğrafı',
       aspectLabel: '16:10',
       mediaKind: 'image',
-      mediaUrl: '/assets/aistudio/unnamed__27__9a238018.webp',
-      imagePosition: 'object-[center_65%]',
-      alt: 'Pasta cila ve boya koruma sonrası parlak lacivert Mercedes-Benz',
+      mediaUrl:
+        '/assets/aistudio/Parlak_Siyah_Otomobil_Detayland_rma_St_dyosu__1__4415ba82.png',
+      imagePosition: 'object-center',
+      alt: 'My Detailing stüdyosunda siyah otomobil kaputuna pasta cila ve boya koruma polisaj uygulaması',
       note: 'Pasta cila ve boya koruma sonrası yüzey parlaklığı.',
     },
   },
@@ -173,6 +174,17 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Aracınızın iç mekanından dış detaylarına kadar her noktasına uzanan, yüzeye uygun ekipmanlarla yapılan titiz temizlik.',
     highlights: ['İç ve dış detaylı temizlik', 'Deri ve kumaş bakımı', 'Ferah kabin hijyeni'],
+    mediaSlot: {
+      id: 'service-detailing',
+      label: 'Detaylı Temizlik Fotoğrafı',
+      aspectLabel: '16:10',
+      mediaKind: 'image',
+      mediaUrl:
+        '/assets/aistudio/Premium_Ara__Detayland_rma_St_dyosu__1__15e74259.png',
+      imagePosition: 'object-center',
+      alt: 'My Detailing stüdyosunda araç içi detaylı temizlik ve fırça uygulaması',
+      note: 'Detaylı iç ve dış temizlik uygulaması.',
+    },
   },
   {
     id: 'celik-rotus',
@@ -182,6 +194,17 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Aracınızın kaportasındaki taş izi ve noktasal boya kusurlarını renk tonuna uyumlu şekilde onaran hassas çelik rötuş uygulaması.',
     highlights: ['Renk koduna uyumlu', 'Pürüzsüz yüzey tesviyesi', 'Noktasal çizik giderme'],
+    mediaSlot: {
+      id: 'service-touchup',
+      label: 'Çelik Rötuş Fotoğrafı',
+      aspectLabel: '16:10',
+      mediaKind: 'image',
+      mediaUrl:
+        '/assets/aistudio/Parlak_BMW_Jant_R_tu_u_Detayland_rma_58f675ac.png',
+      imagePosition: 'object-center',
+      alt: 'My Detailing stüdyosunda siyah BMW üzerinde hassas çelik rötuş uygulaması',
+      note: 'Hassas çelik rötuş uygulaması.',
+    },
   },
   {
     id: 'gocuk-onarim',
@@ -191,6 +214,17 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Aracınızın orijinal boyasına zarar vermeden kaporta üzerindeki vuruk ve göçüklerin profesyonel ekipmanlarla düzeltilmesi.',
     highlights: ['Orijinal boya korunur', 'Hızlı ve temiz işlem', 'Değer kaybını önler'],
+    mediaSlot: {
+      id: 'service-pdr',
+      label: 'Göçük Onarım Fotoğrafı',
+      aspectLabel: '16:10',
+      mediaKind: 'image',
+      mediaUrl:
+        '/assets/aistudio/Profesyonel_G___k_Onar_m_At_lyesi_af535f54.png',
+      imagePosition: 'object-center',
+      alt: 'My Detailing stüdyosunda siyah araç kapısında boyasız göçük onarım uygulaması',
+      note: 'Boyasız göçük düzeltme uygulaması.',
+    },
   },
 ];
 
